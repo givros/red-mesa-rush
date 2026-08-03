@@ -14,7 +14,7 @@ export class ChaseCamera {
   private readonly desiredPosition = new THREE.Vector3();
   private readonly desiredLook = new THREE.Vector3();
   private readonly forward = new THREE.Vector3();
-  private readonly right = new THREE.Vector3();
+  private readonly routeLateral = new THREE.Vector3();
   private readonly routeCameraPoint = new THREE.Vector3();
   private readonly sightPoint = new THREE.Vector3();
   private shake = 0;
@@ -111,8 +111,8 @@ export class ChaseCamera {
 
   private calculateTargets(vehicle: VehicleState, phase: GamePhase, phaseTime: number): void {
     this.forward.set(0, 0, 1).applyQuaternion(vehicle.quaternion).normalize();
-    // Three.js uses +Z as this vehicle's forward axis, so up x forward points right.
-    this.right.crossVectors(UP, this.forward).normalize();
+    // Match CourseRoute's positive authored lateral axis (+X when forward is +Z).
+    this.routeLateral.crossVectors(UP, this.forward).normalize();
 
     const trackSection = phase === 'racing'
       ? this.terrain.sampleTrackData(vehicle.position.x, vehicle.position.z, vehicle.routeDistance).section
@@ -125,7 +125,7 @@ export class ChaseCamera {
       const height = cinematic ? 13 : 8;
       this.desiredPosition.copy(vehicle.position);
       this.desiredPosition.addScaledVector(this.forward, cinematic ? -10 : -8);
-      if (cinematic) this.desiredPosition.addScaledVector(this.right, 10);
+      if (cinematic) this.desiredPosition.addScaledVector(this.routeLateral, 10);
       this.desiredPosition.y = vehicle.position.y + height;
       this.desiredLook.copy(vehicle.position).addScaledVector(this.forward, cinematic ? 4 : 8);
       this.desiredLook.y += 0.9;
@@ -185,7 +185,7 @@ export class ChaseCamera {
       vehicle.position.y + 3.5 + (vehicle.airborne ? 1.2 : 0),
     );
     this.desiredLook.copy(vehicle.position).addScaledVector(this.forward, 5.5 + speedFactor * 8);
-    this.desiredLook.addScaledVector(this.right, slide * 0.35);
+    this.desiredLook.addScaledVector(this.routeLateral, slide * 0.35);
     this.desiredLook.y += 1.05;
   }
 

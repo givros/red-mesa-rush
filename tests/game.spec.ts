@@ -45,7 +45,25 @@ test('complete race shell, controls, progression, finish, and restart work', asy
   await expect.poll(() => page.evaluate(() => window.__THREE_GAME_DIAGNOSTICS__?.player.speedKph ?? 0)).toBeGreaterThan(1);
   expect(await page.evaluate(() => window.__THREE_GAME_DIAGNOSTICS__?.player.progress ?? 0)).toBeGreaterThanOrEqual(before);
 
-  // The quarry broadcast camera belongs on the vehicle's physical right side.
+  const steerFromPlateau = async (key: 'KeyA' | 'KeyD' | 'ArrowLeft' | 'ArrowRight'): Promise<number> => {
+    await page.evaluate(() => {
+      window.__RALLY_DEBUG__?.teleport('plateau');
+      window.__RALLY_DEBUG__?.setAutopilot(false);
+      window.__RALLY_DEBUG__?.setSpeed(55);
+    });
+    const startX = await page.evaluate(() => window.__THREE_GAME_DIAGNOSTICS__?.player.position.x ?? 0);
+    await page.keyboard.down(key);
+    await page.waitForTimeout(650);
+    await page.keyboard.up(key);
+    const endX = await page.evaluate(() => window.__THREE_GAME_DIAGNOSTICS__?.player.position.x ?? 0);
+    return endX - startX;
+  };
+  expect(await steerFromPlateau('KeyD')).toBeLessThan(-0.2);
+  expect(await steerFromPlateau('ArrowRight')).toBeLessThan(-0.2);
+  expect(await steerFromPlateau('KeyA')).toBeGreaterThan(0.2);
+  expect(await steerFromPlateau('ArrowLeft')).toBeGreaterThan(0.2);
+
+  // The quarry broadcast camera stays on the route's positive authored lateral side.
   const quarryView = await page.evaluate(() => {
     window.__RALLY_DEBUG__?.teleport('quarry');
     window.__RALLY_DEBUG__?.setAutopilot(false);
@@ -63,9 +81,9 @@ test('complete race shell, controls, progression, finish, and restart work', asy
     const forwardLength = Math.hypot(forwardX, forwardZ);
     const cameraOffsetX = quarryView.camera.x - quarryView.player.x;
     const cameraOffsetZ = quarryView.camera.z - quarryView.player.z;
-    const signedCameraSide = (cameraOffsetX * forwardZ - cameraOffsetZ * forwardX) / forwardLength;
+    const signedPositiveLateral = (cameraOffsetX * forwardZ - cameraOffsetZ * forwardX) / forwardLength;
     expect(forwardLength).toBeGreaterThan(0.1);
-    expect(signedCameraSide).toBeGreaterThan(5);
+    expect(signedPositiveLateral).toBeGreaterThan(5);
   }
 
   await page.evaluate(() => window.__RALLY_DEBUG__?.teleport('river'));
@@ -158,7 +176,7 @@ test('standard desktop gamepad mappings are analog, deadzoned, and edge-triggere
   await expect.poll(() => page.evaluate(() => window.__THREE_GAME_DIAGNOSTICS__?.player.speedKph ?? 100))
     .toBeLessThan(55);
 
-  // Stick noise inside the deadzone is ignored; positive X steers to the right.
+  // Stick noise inside the deadzone is ignored; positive stick X turns visibly right.
   await page.evaluate(() => {
     window.__RALLY_DEBUG__?.teleport('plateau');
     window.__RALLY_DEBUG__?.setSpeed(55);
@@ -172,7 +190,7 @@ test('standard desktop gamepad mappings are analog, deadzoned, and edge-triggere
   await page.waitForTimeout(650);
   await setSteeringAxis(0);
   const steeredX = await page.evaluate(() => window.__THREE_GAME_DIAGNOSTICS__?.player.position.x ?? 0);
-  expect(steeredX - deadzoneX).toBeGreaterThan(0.2);
+  expect(steeredX - deadzoneX).toBeLessThan(-0.2);
 
   // North face button changes camera once per press, even while held.
   await setButton(3, 1);

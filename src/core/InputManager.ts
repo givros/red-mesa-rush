@@ -88,11 +88,12 @@ export class InputManager {
     const right = this.keys.has('KeyD') || this.keys.has('ArrowRight');
     const forward = this.keys.has('KeyW') || this.keys.has('ArrowUp');
     const reverse = this.keys.has('KeyS') || this.keys.has('ArrowDown');
-    const keyboardSteer = (right ? 1 : 0) - (left ? 1 : 0);
-    const stickSteer = applySignedDeadzone(gamepad?.axes[0] ?? 0, STICK_DEADZONE);
+    // The vehicle is authored forward on +Z, so negative yaw is its visible right turn.
+    const keyboardSteer = (left ? 1 : 0) - (right ? 1 : 0);
+    const stickSteer = -applySignedDeadzone(gamepad?.axes[0] ?? 0, STICK_DEADZONE);
     const dpadSteer = gamepad
-      ? (isButtonDown(gamepad, GAMEPAD_BUTTON.dpadRight) ? 1 : 0)
-        - (isButtonDown(gamepad, GAMEPAD_BUTTON.dpadLeft) ? 1 : 0)
+      ? (isButtonDown(gamepad, GAMEPAD_BUTTON.dpadLeft) ? 1 : 0)
+        - (isButtonDown(gamepad, GAMEPAD_BUTTON.dpadRight) ? 1 : 0)
       : 0;
     const gamepadSteer = Math.abs(stickSteer) >= Math.abs(dpadSteer) ? stickSteer : dpadSteer;
     const triggerThrottle = applyUnsignedDeadzone(
