@@ -1,0 +1,1510 @@
+[
+  {
+    "scenario": "01-starting-grid-wide",
+    "diagnostics": {
+      "frame": 26,
+      "phase": "racing",
+      "raceTime": 2.3166666666666633,
+      "countdown": 0,
+      "section": "plateau",
+      "checkpoint": 0,
+      "checkpointCount": 9,
+      "position": 1,
+      "vehicles": [
+        {
+          "id": "player",
+          "progress": 0.005635426279458415,
+          "speedKph": 45.475344601644,
+          "surface": "gravel",
+          "airborne": false
+        },
+        {
+          "id": "aggressive",
+          "progress": 0.004791706962774686,
+          "speedKph": 44.062732810099696,
+          "surface": "gravel",
+          "airborne": false
+        },
+        {
+          "id": "clean",
+          "progress": 0.0034525145425607193,
+          "speedKph": 40.71826332556299,
+          "surface": "gravel",
+          "airborne": false
+        },
+        {
+          "id": "erratic",
+          "progress": 0.003486621357907563,
+          "speedKph": 43.097889270244984,
+          "surface": "gravel",
+          "airborne": false
+        }
+      ],
+      "player": {
+        "position": {
+          "x": -0.06967532147974591,
+          "y": 320.60912317164326,
+          "z": 29.43860903936206
+        },
+        "speedKph": 45.475344601644,
+        "progress": 0.005635426279458415,
+        "routeDistance": 29.442179220865118,
+        "lateralOffset": -0.06967532147974591,
+        "headingAlignment": 0.9992557934835782,
+        "surface": "gravel",
+        "wrongWay": false
+      },
+      "renderer": {
+        "calls": 688,
+        "triangles": 164886,
+        "geometries": 114,
+        "textures": 41,
+        "pipeline": {
+          "enabled": true,
+          "passes": 3,
+          "renderTargetWidth": 2592,
+          "renderTargetHeight": 1675,
+          "postProcessingScale": 1,
+          "normalAwareEdges": true,
+          "atmosphereSteps": 6
+        }
+      },
+      "physics": {
+        "engine": "custom-arcade-4wheel",
+        "timestep": 0.016666666666666666,
+        "bodies": 4,
+        "wheelContacts": 16
+      },
+      "quality": {
+        "preset": "high",
+        "pixelRatio": 1.5,
+        "shadowResolution": 2048,
+        "terrainLOD": 3,
+        "foliageDensity": 1,
+        "particleDensity": 1,
+        "postProcessingScale": 1,
+        "edgePassEnabled": true
+      },
+      "metrics": {
+        "fps": 2.311213842306222,
+        "averageFrameMs": 432.6730749423687,
+        "p95FrameMs": 1033.300048828125,
+        "maxFrameMs": 1416.699951171875,
+        "frameSamples": 26
+      },
+      "canvas": {
+        "clientWidth": 1728,
+        "clientHeight": 1117,
+        "width": 2592,
+        "height": 1675,
+        "dpr": 1.4995523724261415,
+        "deviceDpr": 2
+      }
+    },
+    "camera": {
+      "camera": {
+        "x": 9.462920364814078,
+        "y": 327.1420318830573,
+        "z": 18.72348232502302
+      },
+      "player": {
+        "x": -0.10820303323196442,
+        "y": 320.53489607400167,
+        "z": 34.75246467668173
+      },
+      "blockers": []
+    }
+  },
+  {
+    "scenario": "02-player-three-quarter",
+    "diagnostics": {
+      "frame": 58,
+      "phase": "racing",
+      "raceTime": 5.566666666666652,
+      "countdown": 0,
+      "section": "plateau",
+      "checkpoint": 0,
+      "checkpointCount": 9,
+      "position": 4,
+      "vehicles": [
+        {
+          "id": "player",
+          "progress": 0.006553720758195906,
+          "speedKph": 53.286609936479685,
+          "surface": "gravel",
+          "airborne": false
+        },
+        {
+          "id": "aggressive",
+          "progress": 0.01878770402251598,
+          "speedKph": 116.3822297066137,
+          "surface": "gravel",
+          "airborne": false
+        },
+        {
+          "id": "clean",
+          "progress": 0.016218515605475402,
+          "speedKph": 106.47269386460977,
+          "surface": "gravel",
+          "airborne": false
+        },
+        {
+          "id": "erratic",
+          "progress": 0.016793234133797866,
+          "speedKph": 108.26963423756945,
+          "surface": "gravel",
+          "airborne": false
+        }
+      ],
+      "player": {
+        "position": {
+          "x": -0.0009399192832872908,
+          "y": 320.5440383620761,
+          "z": 34.23572414050735
+        },
+        "speedKph": 53.286609936479685,
+        "progress": 0.006553720758195906,
+        "routeDistance": 34.239791553949956,
+        "lateralOffset": -0.0009399192832872908,
+        "headingAlignment": 0.9994942841560155,
+        "surface": "gravel",
+        "wrongWay": false
+      },
+      "renderer": {
+        "calls": 650,
+        "triangles": 155734,
+        "geometries": 120,
+        "textures": 47,
+        "pipeline": {
+          "enabled": true,
+          "passes": 3,
+          "renderTargetWidth": 2592,
+          "renderTargetHeight": 1675,
+          "postProcessingScale": 1,
+          "normalAwareEdges": true,
+          "atmosphereSteps": 6
+        }
+      },
+      "physics": {
+        "engine": "custom-arcade-4wheel",
+        "timestep": 0.016666666666666666,
+        "bodies": 4,
+        "wheelContacts": 16
+      },
+      "quality": {
+        "preset": "high",
+        "pixelRatio": 1.5,
+        "shadowResolution": 2048,
+        "terrainLOD": 3,
+        "foliageDensity": 1,
+        "particleDensity": 1,
+        "postProcessingScale": 1,
+        "edgePassEnabled": true
+      },
+      "metrics": {
+        "fps": 2.5664738843520176,
+        "averageFrameMs": 389.63965544207343,
+        "p95FrameMs": 983.2999877929688,
+        "maxFrameMs": 1416.699951171875,
+        "frameSamples": 58
+      },
+      "canvas": {
+        "clientWidth": 1728,
+        "clientHeight": 1117,
+        "width": 2592,
+        "height": 1675,
+        "dpr": 1.4995523724261415,
+        "deviceDpr": 2
+      }
+    },
+    "camera": {
+      "camera": {
+        "x": 0.0094541433597319,
+        "y": 324.178641867506,
+        "z": 27.622059516116508
+      },
+      "player": {
+        "x": -0.04668718017988015,
+        "y": 320.4726166671669,
+        "z": 39.539882417239646
+      },
+      "blockers": []
+    }
+  },
+  {
+    "scenario": "03-four-vehicles-dust",
+    "diagnostics": {
+      "frame": 90,
+      "phase": "racing",
+      "raceTime": 8.766666666666682,
+      "countdown": 0,
+      "section": "descent",
+      "checkpoint": 1,
+      "checkpointCount": 9,
+      "position": 1,
+      "vehicles": [
+        {
+          "id": "player",
+          "progress": 0.08919387601003483,
+          "speedKph": 103.99903258516267,
+          "surface": "gravel",
+          "airborne": false
+        },
+        {
+          "id": "aggressive",
+          "progress": 0.08065383162732503,
+          "speedKph": 54.834577146339846,
+          "surface": "gravel",
+          "airborne": false
+        },
+        {
+          "id": "clean",
+          "progress": 0.07942038380903492,
+          "speedKph": 50.429423213212495,
+          "surface": "gravel",
+          "airborne": false
+        },
+        {
+          "id": "erratic",
+          "progress": 0.07758940051860645,
+          "speedKph": 56.212780064730985,
+          "surface": "gravel",
+          "airborne": false
+        }
+      ],
+      "player": {
+        "position": {
+          "x": 10.151224741718272,
+          "y": 305.40618616476945,
+          "z": 464.9739459802982
+        },
+        "speedKph": 103.99903258516267,
+        "progress": 0.08919387601003483,
+        "routeDistance": 465.9917373887537,
+        "lateralOffset": -2.02151103153238,
+        "headingAlignment": 0.9999587228159929,
+        "surface": "gravel",
+        "wrongWay": false
+      },
+      "renderer": {
+        "calls": 237,
+        "triangles": 125974,
+        "geometries": 120,
+        "textures": 47,
+        "pipeline": {
+          "enabled": true,
+          "passes": 3,
+          "renderTargetWidth": 2592,
+          "renderTargetHeight": 1675,
+          "postProcessingScale": 1,
+          "normalAwareEdges": true,
+          "atmosphereSteps": 6
+        }
+      },
+      "physics": {
+        "engine": "custom-arcade-4wheel",
+        "timestep": 0.016666666666666666,
+        "bodies": 4,
+        "wheelContacts": 16
+      },
+      "quality": {
+        "preset": "high",
+        "pixelRatio": 1.5,
+        "shadowResolution": 2048,
+        "terrainLOD": 3,
+        "foliageDensity": 1,
+        "particleDensity": 1,
+        "postProcessingScale": 1,
+        "edgePassEnabled": true
+      },
+      "metrics": {
+        "fps": 2.576081240709847,
+        "averageFrameMs": 388.18651531519515,
+        "p95FrameMs": 533.2999877929688,
+        "maxFrameMs": 1416.699951171875,
+        "frameSamples": 89
+      },
+      "canvas": {
+        "clientWidth": 1728,
+        "clientHeight": 1117,
+        "width": 2592,
+        "height": 1675,
+        "dpr": 1.4995523724261415,
+        "deviceDpr": 2
+      }
+    },
+    "camera": {
+      "camera": {
+        "x": 11.150284679629975,
+        "y": 309.8561227966305,
+        "z": 458.4976328170247
+      },
+      "player": {
+        "x": 11.545313862362924,
+        "y": 304.4498942213197,
+        "z": 474.49234997567345
+      },
+      "blockers": []
+    }
+  },
+  {
+    "scenario": "04-canyon-switchback",
+    "diagnostics": {
+      "frame": 122,
+      "phase": "racing",
+      "raceTime": 11.96666666666684,
+      "countdown": 0,
+      "section": "switchbacks",
+      "checkpoint": 2,
+      "checkpointCount": 9,
+      "position": 1,
+      "vehicles": [
+        {
+          "id": "player",
+          "progress": 0.2289654451309667,
+          "speedKph": 80.22985578737453,
+          "surface": "gravel",
+          "airborne": false
+        },
+        {
+          "id": "aggressive",
+          "progress": 0.09608535093479727,
+          "speedKph": 115.2232363603916,
+          "surface": "gravel",
+          "airborne": false
+        },
+        {
+          "id": "clean",
+          "progress": 0.09320481334338526,
+          "speedKph": 102.9943409955359,
+          "surface": "gravel",
+          "airborne": false
+        },
+        {
+          "id": "erratic",
+          "progress": 0.09261965954961335,
+          "speedKph": 105.01318921340612,
+          "surface": "gravel",
+          "airborne": false
+        }
+      ],
+      "player": {
+        "position": {
+          "x": 100.66428174478368,
+          "y": 223.10460498342488,
+          "z": 1147.7219488606913
+        },
+        "speedKph": 80.22985578737453,
+        "progress": 0.2289654451309667,
+        "routeDistance": 1196.2256866891244,
+        "lateralOffset": -6.524671660259985,
+        "headingAlignment": 0.999896133122086,
+        "surface": "gravel",
+        "wrongWay": false
+      },
+      "renderer": {
+        "calls": 261,
+        "triangles": 137474,
+        "geometries": 132,
+        "textures": 47,
+        "pipeline": {
+          "enabled": true,
+          "passes": 3,
+          "renderTargetWidth": 2592,
+          "renderTargetHeight": 1675,
+          "postProcessingScale": 1,
+          "normalAwareEdges": true,
+          "atmosphereSteps": 6
+        }
+      },
+      "physics": {
+        "engine": "custom-arcade-4wheel",
+        "timestep": 0.016666666666666666,
+        "bodies": 4,
+        "wheelContacts": 16
+      },
+      "quality": {
+        "preset": "high",
+        "pixelRatio": 1.5,
+        "shadowResolution": 2048,
+        "terrainLOD": 3,
+        "foliageDensity": 1,
+        "particleDensity": 1,
+        "postProcessingScale": 1,
+        "edgePassEnabled": true
+      },
+      "metrics": {
+        "fps": 2.604121835139035,
+        "averageFrameMs": 384.00661079154526,
+        "p95FrameMs": 466.6000061035156,
+        "maxFrameMs": 1416.699951171875,
+        "frameSamples": 121
+      },
+      "canvas": {
+        "clientWidth": 1728,
+        "clientHeight": 1117,
+        "width": 2592,
+        "height": 1675,
+        "dpr": 1.4995523724261415,
+        "deviceDpr": 2
+      }
+    },
+    "camera": {
+      "camera": {
+        "x": 97.44718357827918,
+        "y": 227.38242181052462,
+        "z": 1138.6813045055148
+      },
+      "player": {
+        "x": 107.07721257334634,
+        "y": 222.65079902931458,
+        "z": 1151.397637323448
+      },
+      "blockers": []
+    }
+  },
+  {
+    "scenario": "05-rock-crawl-shortcut",
+    "diagnostics": {
+      "frame": 156,
+      "phase": "racing",
+      "raceTime": 15.400000000000345,
+      "countdown": 0,
+      "section": "rock-split",
+      "checkpoint": 3,
+      "checkpointCount": 9,
+      "position": 1,
+      "vehicles": [
+        {
+          "id": "player",
+          "progress": 0.3804786316681598,
+          "speedKph": 77.56945267104504,
+          "surface": "gravel",
+          "airborne": false
+        },
+        {
+          "id": "aggressive",
+          "progress": 0.37452727668304403,
+          "speedKph": 53.46162471524872,
+          "surface": "gravel",
+          "airborne": false
+        },
+        {
+          "id": "clean",
+          "progress": 0.3738955590713782,
+          "speedKph": 48.18933409370085,
+          "surface": "rock",
+          "airborne": false
+        },
+        {
+          "id": "erratic",
+          "progress": 0.3716289247197373,
+          "speedKph": 55.16773546330955,
+          "surface": "gravel",
+          "airborne": false
+        }
+      ],
+      "player": {
+        "position": {
+          "x": 123.0523024200836,
+          "y": 144.53823628806077,
+          "z": 1524.123651247147
+        },
+        "speedKph": 77.56945267104504,
+        "progress": 0.3804786316681598,
+        "routeDistance": 1987.803496625645,
+        "lateralOffset": -1.5831033214957464,
+        "headingAlignment": 0.9949299435211212,
+        "surface": "gravel",
+        "wrongWay": false
+      },
+      "renderer": {
+        "calls": 265,
+        "triangles": 128990,
+        "geometries": 133,
+        "textures": 47,
+        "pipeline": {
+          "enabled": true,
+          "passes": 3,
+          "renderTargetWidth": 2592,
+          "renderTargetHeight": 1675,
+          "postProcessingScale": 1,
+          "normalAwareEdges": true,
+          "atmosphereSteps": 6
+        }
+      },
+      "physics": {
+        "engine": "custom-arcade-4wheel",
+        "timestep": 0.016666666666666666,
+        "bodies": 4,
+        "wheelContacts": 14
+      },
+      "quality": {
+        "preset": "high",
+        "pixelRatio": 1.5,
+        "shadowResolution": 2048,
+        "terrainLOD": 3,
+        "foliageDensity": 1,
+        "particleDensity": 1,
+        "postProcessingScale": 1,
+        "edgePassEnabled": true
+      },
+      "metrics": {
+        "fps": 2.536235440288062,
+        "averageFrameMs": 394.285161430605,
+        "p95FrameMs": 533.2999877929688,
+        "maxFrameMs": 1416.699951171875,
+        "frameSamples": 155
+      },
+      "canvas": {
+        "clientWidth": 1728,
+        "clientHeight": 1117,
+        "width": 2592,
+        "height": 1675,
+        "dpr": 1.4995523724261415,
+        "deviceDpr": 2
+      }
+    },
+    "camera": {
+      "camera": {
+        "x": 121.36134583110818,
+        "y": 148.55627308273486,
+        "z": 1518.9162008880028
+      },
+      "player": {
+        "x": 128.54449234863338,
+        "y": 144.22377410408203,
+        "z": 1530.427112009388
+      },
+      "blockers": []
+    }
+  },
+  {
+    "scenario": "06-river-crossing",
+    "diagnostics": {
+      "frame": 189,
+      "phase": "racing",
+      "raceTime": 18.666666666666888,
+      "countdown": 0,
+      "section": "river",
+      "checkpoint": 4,
+      "checkpointCount": 9,
+      "position": 1,
+      "vehicles": [
+        {
+          "id": "player",
+          "progress": 0.47589761730457575,
+          "speedKph": 49.250221597147835,
+          "surface": "water",
+          "airborne": false
+        },
+        {
+          "id": "aggressive",
+          "progress": 0.47144876902405136,
+          "speedKph": 43.10044426120894,
+          "surface": "water",
+          "airborne": false
+        },
+        {
+          "id": "clean",
+          "progress": 0.47022864252912044,
+          "speedKph": 39.17610159574718,
+          "surface": "rock",
+          "airborne": false
+        },
+        {
+          "id": "erratic",
+          "progress": 0.46848691304612483,
+          "speedKph": 42.77663812441461,
+          "surface": "rock",
+          "airborne": false
+        }
+      ],
+      "player": {
+        "position": {
+          "x": 347.9931184988553,
+          "y": 116.46135038211112,
+          "z": 1869.7610417779315
+        },
+        "speedKph": 49.250221597147835,
+        "progress": 0.47589761730457575,
+        "routeDistance": 2486.3182028548426,
+        "lateralOffset": -1.6285674727727746,
+        "headingAlignment": 0.9962139548232491,
+        "surface": "water",
+        "wrongWay": false
+      },
+      "renderer": {
+        "calls": 333,
+        "triangles": 134110,
+        "geometries": 138,
+        "textures": 47,
+        "pipeline": {
+          "enabled": true,
+          "passes": 3,
+          "renderTargetWidth": 2592,
+          "renderTargetHeight": 1675,
+          "postProcessingScale": 1,
+          "normalAwareEdges": true,
+          "atmosphereSteps": 6
+        }
+      },
+      "physics": {
+        "engine": "custom-arcade-4wheel",
+        "timestep": 0.016666666666666666,
+        "bodies": 4,
+        "wheelContacts": 16
+      },
+      "quality": {
+        "preset": "high",
+        "pixelRatio": 1.5,
+        "shadowResolution": 2048,
+        "terrainLOD": 3,
+        "foliageDensity": 1,
+        "particleDensity": 1,
+        "postProcessingScale": 1,
+        "edgePassEnabled": true
+      },
+      "metrics": {
+        "fps": 2.4945696661092627,
+        "averageFrameMs": 400.8707447965094,
+        "p95FrameMs": 516.7999877929688,
+        "maxFrameMs": 1416.699951171875,
+        "frameSamples": 188
+      },
+      "canvas": {
+        "clientWidth": 1728,
+        "clientHeight": 1117,
+        "width": 2592,
+        "height": 1675,
+        "dpr": 1.4995523724261415,
+        "deviceDpr": 2
+      }
+    },
+    "camera": {
+      "camera": {
+        "x": 350.8099812298861,
+        "y": 120.5675348501432,
+        "z": 1863.376129317978
+      },
+      "player": {
+        "x": 346.9004417509785,
+        "y": 115.91313788900113,
+        "z": 1874.042647631729
+      },
+      "blockers": []
+    }
+  },
+  {
+    "scenario": "07-muddy-floodplain",
+    "diagnostics": {
+      "frame": 221,
+      "phase": "racing",
+      "raceTime": 21.866666666666706,
+      "countdown": 0,
+      "section": "floodplain",
+      "checkpoint": 5,
+      "checkpointCount": 9,
+      "position": 1,
+      "vehicles": [
+        {
+          "id": "player",
+          "progress": 0.5430758863089281,
+          "speedKph": 77.31931943336852,
+          "surface": "mud",
+          "airborne": false
+        },
+        {
+          "id": "aggressive",
+          "progress": 0.4791044170174969,
+          "speedKph": 45.28493926071532,
+          "surface": "water",
+          "airborne": false
+        },
+        {
+          "id": "clean",
+          "progress": 0.477338286430403,
+          "speedKph": 42.065250943146744,
+          "surface": "water",
+          "airborne": false
+        },
+        {
+          "id": "erratic",
+          "progress": 0.47564055550668893,
+          "speedKph": 42.20354525934567,
+          "surface": "water",
+          "airborne": false
+        }
+      ],
+      "player": {
+        "position": {
+          "x": 377.5646456585249,
+          "y": 85.5175263665464,
+          "z": 2214.0984618797634
+        },
+        "speedKph": 77.31931943336852,
+        "progress": 0.5430758863089281,
+        "routeDistance": 2837.2898131096235,
+        "lateralOffset": -2.807473399522742,
+        "headingAlignment": 0.9987941503284601,
+        "surface": "mud",
+        "wrongWay": false
+      },
+      "renderer": {
+        "calls": 254,
+        "triangles": 119550,
+        "geometries": 138,
+        "textures": 47,
+        "pipeline": {
+          "enabled": true,
+          "passes": 3,
+          "renderTargetWidth": 2592,
+          "renderTargetHeight": 1675,
+          "postProcessingScale": 1,
+          "normalAwareEdges": true,
+          "atmosphereSteps": 6
+        }
+      },
+      "physics": {
+        "engine": "custom-arcade-4wheel",
+        "timestep": 0.016666666666666666,
+        "bodies": 4,
+        "wheelContacts": 16
+      },
+      "quality": {
+        "preset": "high",
+        "pixelRatio": 1.5,
+        "shadowResolution": 2048,
+        "terrainLOD": 3,
+        "foliageDensity": 1,
+        "particleDensity": 1,
+        "postProcessingScale": 1,
+        "edgePassEnabled": true
+      },
+      "metrics": {
+        "fps": 2.5361224536492575,
+        "averageFrameMs": 394.3027272051031,
+        "p95FrameMs": 499.8999938964844,
+        "maxFrameMs": 1416.699951171875,
+        "frameSamples": 220
+      },
+      "canvas": {
+        "clientWidth": 1728,
+        "clientHeight": 1117,
+        "width": 2592,
+        "height": 1675,
+        "dpr": 1.4995523724261415,
+        "deviceDpr": 2
+      }
+    },
+    "camera": {
+      "camera": {
+        "x": 377.215869271382,
+        "y": 89.28554566692675,
+        "z": 2206.9443411139746
+      },
+      "player": {
+        "x": 380.7468133606079,
+        "y": 85.44195783705814,
+        "z": 2220.4913884107395
+      },
+      "blockers": []
+    }
+  },
+  {
+    "scenario": "08-tabletop-jump",
+    "diagnostics": {
+      "frame": 355,
+      "phase": "racing",
+      "raceTime": 35.21666666666595,
+      "countdown": 0,
+      "section": "sand-wash",
+      "checkpoint": 6,
+      "checkpointCount": 9,
+      "position": 1,
+      "vehicles": [
+        {
+          "id": "player",
+          "progress": 0.6952862910686154,
+          "speedKph": 90.95900040004742,
+          "surface": "sand",
+          "airborne": false
+        },
+        {
+          "id": "aggressive",
+          "progress": 0.5120074278638053,
+          "speedKph": 53.14758335904219,
+          "surface": "rock",
+          "airborne": false
+        },
+        {
+          "id": "clean",
+          "progress": 0.5090929432215977,
+          "speedKph": 48.07714089104736,
+          "surface": "water",
+          "airborne": false
+        },
+        {
+          "id": "erratic",
+          "progress": 0.5056406809426998,
+          "speedKph": 42.70117788462134,
+          "surface": "water",
+          "airborne": false
+        }
+      ],
+      "player": {
+        "position": {
+          "x": 430.79626689196704,
+          "y": 75.4232889291943,
+          "z": 2963.4476582852685
+        },
+        "speedKph": 90.95900040004742,
+        "progress": 0.6952862910686154,
+        "routeDistance": 3632.5102266123645,
+        "lateralOffset": -2.3957148176111733,
+        "headingAlignment": 0.9994323127742588,
+        "surface": "sand",
+        "wrongWay": false
+      },
+      "renderer": {
+        "calls": 243,
+        "triangles": 109986,
+        "geometries": 138,
+        "textures": 47,
+        "pipeline": {
+          "enabled": true,
+          "passes": 3,
+          "renderTargetWidth": 2592,
+          "renderTargetHeight": 1675,
+          "postProcessingScale": 1,
+          "normalAwareEdges": true,
+          "atmosphereSteps": 6
+        }
+      },
+      "physics": {
+        "engine": "custom-arcade-4wheel",
+        "timestep": 0.016666666666666666,
+        "bodies": 4,
+        "wheelContacts": 16
+      },
+      "quality": {
+        "preset": "high",
+        "pixelRatio": 1.5,
+        "shadowResolution": 2048,
+        "terrainLOD": 3,
+        "foliageDensity": 1,
+        "particleDensity": 1,
+        "postProcessingScale": 1,
+        "edgePassEnabled": true
+      },
+      "metrics": {
+        "fps": 2.634938547430132,
+        "averageFrameMs": 379.5154922968905,
+        "p95FrameMs": 466.70001220703125,
+        "maxFrameMs": 1416.699951171875,
+        "frameSamples": 355
+      },
+      "canvas": {
+        "clientWidth": 1728,
+        "clientHeight": 1117,
+        "width": 2592,
+        "height": 1675,
+        "dpr": 1.4995523724261415,
+        "deviceDpr": 2
+      }
+    },
+    "camera": {
+      "camera": {
+        "x": 430.6749221864128,
+        "y": 79.20323636371802,
+        "z": 2957.7875355043175
+      },
+      "player": {
+        "x": 435.12546942099124,
+        "y": 75.24139729091905,
+        "z": 2972.1211956881225
+      },
+      "blockers": []
+    }
+  },
+  {
+    "scenario": "09-ravine-jump",
+    "diagnostics": {
+      "frame": 391,
+      "phase": "racing",
+      "raceTime": 38.816666666665746,
+      "countdown": 0,
+      "section": "sand-wash",
+      "checkpoint": 6,
+      "checkpointCount": 9,
+      "position": 1,
+      "vehicles": [
+        {
+          "id": "player",
+          "progress": 0.6499220562441587,
+          "speedKph": 75.42329931579971,
+          "surface": "sand",
+          "airborne": false
+        },
+        {
+          "id": "aggressive",
+          "progress": 0.5227563738481642,
+          "speedKph": 70.25964969444686,
+          "surface": "rock",
+          "airborne": false
+        },
+        {
+          "id": "clean",
+          "progress": 0.5189386782899814,
+          "speedKph": 53.493961318619235,
+          "surface": "rock",
+          "airborne": false
+        },
+        {
+          "id": "erratic",
+          "progress": 0.5143301368219939,
+          "speedKph": 48.49010583080346,
+          "surface": "rock",
+          "airborne": false
+        }
+      ],
+      "player": {
+        "position": {
+          "x": 376.4954897909192,
+          "y": 78.53629012431222,
+          "z": 2733.8142871624063
+        },
+        "speedKph": 75.42329931579971,
+        "progress": 0.6499220562441587,
+        "routeDistance": 3395.505630032419,
+        "lateralOffset": -3.1483450133630635,
+        "headingAlignment": 0.9921422449208456,
+        "surface": "sand",
+        "wrongWay": false
+      },
+      "renderer": {
+        "calls": 241,
+        "triangles": 112114,
+        "geometries": 138,
+        "textures": 47,
+        "pipeline": {
+          "enabled": true,
+          "passes": 3,
+          "renderTargetWidth": 2592,
+          "renderTargetHeight": 1675,
+          "postProcessingScale": 1,
+          "normalAwareEdges": true,
+          "atmosphereSteps": 6
+        }
+      },
+      "physics": {
+        "engine": "custom-arcade-4wheel",
+        "timestep": 0.016666666666666666,
+        "bodies": 4,
+        "wheelContacts": 14
+      },
+      "quality": {
+        "preset": "high",
+        "pixelRatio": 1.5,
+        "shadowResolution": 2048,
+        "terrainLOD": 3,
+        "foliageDensity": 1,
+        "particleDensity": 1,
+        "postProcessingScale": 1,
+        "edgePassEnabled": true
+      },
+      "metrics": {
+        "fps": 2.623678602938378,
+        "averageFrameMs": 381.14424490867674,
+        "p95FrameMs": 466.70001220703125,
+        "maxFrameMs": 1416.699951171875,
+        "frameSamples": 391
+      },
+      "canvas": {
+        "clientWidth": 1728,
+        "clientHeight": 1117,
+        "width": 2592,
+        "height": 1675,
+        "dpr": 1.4995523724261415,
+        "deviceDpr": 2
+      }
+    },
+    "camera": {
+      "camera": {
+        "x": 387.98030920700114,
+        "y": 84.7076183517018,
+        "z": 2724.405510064369
+      },
+      "player": {
+        "x": 376.25745407101954,
+        "y": 78.09278601258163,
+        "z": 2741.997040069218
+      },
+      "blockers": []
+    }
+  },
+  {
+    "scenario": "10-quarry-hairpin",
+    "diagnostics": {
+      "frame": 425,
+      "phase": "racing",
+      "raceTime": 42.29999999999888,
+      "countdown": 0,
+      "section": "quarry",
+      "checkpoint": 7,
+      "checkpointCount": 9,
+      "position": 1,
+      "vehicles": [
+        {
+          "id": "player",
+          "progress": 0.8121014786561689,
+          "speedKph": 48.05100387914985,
+          "surface": "rock",
+          "airborne": false
+        },
+        {
+          "id": "aggressive",
+          "progress": 0.5372608112027235,
+          "speedKph": 81.36948463334215,
+          "surface": "mud",
+          "airborne": false
+        },
+        {
+          "id": "clean",
+          "progress": 0.5318215012031945,
+          "speedKph": 76.87171997540395,
+          "surface": "water",
+          "airborne": false
+        },
+        {
+          "id": "erratic",
+          "progress": 0.5236688968189245,
+          "speedKph": 59.52509722477746,
+          "surface": "rock",
+          "airborne": false
+        }
+      ],
+      "player": {
+        "position": {
+          "x": 586.3090624234421,
+          "y": 70.09026604439505,
+          "z": 3360.4244698657385
+        },
+        "speedKph": 48.05100387914985,
+        "progress": 0.8121014786561689,
+        "routeDistance": 4242.808989850247,
+        "lateralOffset": 1.323297690651659,
+        "headingAlignment": 0.9957166166898672,
+        "surface": "rock",
+        "wrongWay": false
+      },
+      "renderer": {
+        "calls": 262,
+        "triangles": 137846,
+        "geometries": 138,
+        "textures": 47,
+        "pipeline": {
+          "enabled": true,
+          "passes": 3,
+          "renderTargetWidth": 2592,
+          "renderTargetHeight": 1675,
+          "postProcessingScale": 1,
+          "normalAwareEdges": true,
+          "atmosphereSteps": 6
+        }
+      },
+      "physics": {
+        "engine": "custom-arcade-4wheel",
+        "timestep": 0.016666666666666666,
+        "bodies": 4,
+        "wheelContacts": 16
+      },
+      "quality": {
+        "preset": "high",
+        "pixelRatio": 1.5,
+        "shadowResolution": 2048,
+        "terrainLOD": 3,
+        "foliageDensity": 1,
+        "particleDensity": 1,
+        "postProcessingScale": 1,
+        "edgePassEnabled": true
+      },
+      "metrics": {
+        "fps": 2.6187123983052936,
+        "averageFrameMs": 381.86705827152025,
+        "p95FrameMs": 466.79998779296875,
+        "maxFrameMs": 1416.699951171875,
+        "frameSamples": 425
+      },
+      "canvas": {
+        "clientWidth": 1728,
+        "clientHeight": 1117,
+        "width": 2592,
+        "height": 1675,
+        "dpr": 1.4995523724261415,
+        "deviceDpr": 2
+      }
+    },
+    "camera": {
+      "camera": {
+        "x": 594.2453107890402,
+        "y": 82.91061333722388,
+        "z": 3370.107047196921
+      },
+      "player": {
+        "x": 587.7381693362564,
+        "y": 69.8474721067546,
+        "z": 3355.0150146258497
+      },
+      "blockers": []
+    }
+  },
+  {
+    "scenario": "11-final-sprint",
+    "diagnostics": {
+      "frame": 460,
+      "phase": "racing",
+      "raceTime": 45.79999999999868,
+      "countdown": 0,
+      "section": "ridge",
+      "checkpoint": 8,
+      "checkpointCount": 9,
+      "position": 1,
+      "vehicles": [
+        {
+          "id": "player",
+          "progress": 0.8788934522571974,
+          "speedKph": 95.7585131255957,
+          "surface": "gravel",
+          "airborne": false
+        },
+        {
+          "id": "aggressive",
+          "progress": 0.8696809837615255,
+          "speedKph": 31.345285022783063,
+          "surface": "gravel",
+          "airborne": false
+        },
+        {
+          "id": "clean",
+          "progress": 0.8681257529933549,
+          "speedKph": 23.563864638021403,
+          "surface": "gravel",
+          "airborne": false
+        },
+        {
+          "id": "erratic",
+          "progress": 0.8667141064056871,
+          "speedKph": 34.97482516797853,
+          "surface": "gravel",
+          "airborne": false
+        }
+      ],
+      "player": {
+        "position": {
+          "x": 672.676575043729,
+          "y": 92.32500346563033,
+          "z": 3461.4511027036274
+        },
+        "speedKph": 95.7585131255957,
+        "progress": 0.8788934522571974,
+        "routeDistance": 4591.762406993654,
+        "lateralOffset": 3.4487010739012867,
+        "headingAlignment": 0.9994285980697193,
+        "surface": "gravel",
+        "wrongWay": false
+      },
+      "renderer": {
+        "calls": 254,
+        "triangles": 103174,
+        "geometries": 138,
+        "textures": 47,
+        "pipeline": {
+          "enabled": true,
+          "passes": 3,
+          "renderTargetWidth": 2592,
+          "renderTargetHeight": 1675,
+          "postProcessingScale": 1,
+          "normalAwareEdges": true,
+          "atmosphereSteps": 6
+        }
+      },
+      "physics": {
+        "engine": "custom-arcade-4wheel",
+        "timestep": 0.016666666666666666,
+        "bodies": 4,
+        "wheelContacts": 16
+      },
+      "quality": {
+        "preset": "high",
+        "pixelRatio": 1.5,
+        "shadowResolution": 2048,
+        "terrainLOD": 3,
+        "foliageDensity": 1,
+        "particleDensity": 1,
+        "postProcessingScale": 1,
+        "edgePassEnabled": true
+      },
+      "metrics": {
+        "fps": 2.6038667755169236,
+        "averageFrameMs": 384.044225842345,
+        "p95FrameMs": 483.3999938964844,
+        "maxFrameMs": 1416.699951171875,
+        "frameSamples": 459
+      },
+      "canvas": {
+        "clientWidth": 1728,
+        "clientHeight": 1117,
+        "width": 2592,
+        "height": 1675,
+        "dpr": 1.4995523724261415,
+        "deviceDpr": 2
+      }
+    },
+    "camera": {
+      "camera": {
+        "x": 673.108460715991,
+        "y": 96.18148813160867,
+        "z": 3453.7649036498483
+      },
+      "player": {
+        "x": 669.0045064267391,
+        "y": 93.6371333960344,
+        "z": 3468.7205950786215
+      },
+      "blockers": []
+    }
+  },
+  {
+    "scenario": "12-finish-line-cinematic",
+    "diagnostics": {
+      "frame": 487,
+      "phase": "finished",
+      "raceTime": 46.39999999999865,
+      "countdown": 0,
+      "section": "outpost",
+      "checkpoint": 9,
+      "checkpointCount": 9,
+      "position": 1,
+      "vehicles": [
+        {
+          "id": "player",
+          "progress": 0.9700218304701396,
+          "speedKph": 97.2425546083911,
+          "surface": "gravel",
+          "airborne": false
+        },
+        {
+          "id": "aggressive",
+          "progress": 0.8732460344523562,
+          "speedKph": 3.668880562674085,
+          "surface": "gravel",
+          "airborne": false
+        },
+        {
+          "id": "clean",
+          "progress": 0.8704316163634153,
+          "speedKph": 2.2063861943691077,
+          "surface": "gravel",
+          "airborne": false
+        },
+        {
+          "id": "erratic",
+          "progress": 0.8706858022569475,
+          "speedKph": 3.029320609115933,
+          "surface": "gravel",
+          "airborne": false
+        }
+      ],
+      "player": {
+        "position": {
+          "x": 700.7847549498379,
+          "y": 57.93882797197286,
+          "z": 3914.4998705330704
+        },
+        "speedKph": 97.2425546083911,
+        "progress": 0.9700218304701396,
+        "routeDistance": 5067.860914968471,
+        "lateralOffset": 2.033027857166899,
+        "headingAlignment": 0.9971182993230097,
+        "surface": "gravel",
+        "wrongWay": false
+      },
+      "renderer": {
+        "calls": 208,
+        "triangles": 88830,
+        "geometries": 138,
+        "textures": 47,
+        "pipeline": {
+          "enabled": true,
+          "passes": 3,
+          "renderTargetWidth": 2592,
+          "renderTargetHeight": 1675,
+          "postProcessingScale": 1,
+          "normalAwareEdges": true,
+          "atmosphereSteps": 6
+        }
+      },
+      "physics": {
+        "engine": "custom-arcade-4wheel",
+        "timestep": 0.016666666666666666,
+        "bodies": 4,
+        "wheelContacts": 16
+      },
+      "quality": {
+        "preset": "high",
+        "pixelRatio": 1.5,
+        "shadowResolution": 2048,
+        "terrainLOD": 3,
+        "foliageDensity": 1,
+        "particleDensity": 1,
+        "postProcessingScale": 1,
+        "edgePassEnabled": true
+      },
+      "metrics": {
+        "fps": 2.6223780974204782,
+        "averageFrameMs": 381.3332642549362,
+        "p95FrameMs": 483.29998779296875,
+        "maxFrameMs": 1416.699951171875,
+        "frameSamples": 487
+      },
+      "canvas": {
+        "clientWidth": 1728,
+        "clientHeight": 1117,
+        "width": 2592,
+        "height": 1675,
+        "dpr": 1.4995523724261415,
+        "deviceDpr": 2
+      }
+    },
+    "camera": {
+      "camera": {
+        "x": 706.8764741218674,
+        "y": 63.84949826450212,
+        "z": 3904.7852161498113
+      },
+      "player": {
+        "x": 700.7847549498379,
+        "y": 57.93882797197286,
+        "z": 3914.4998705330704
+      },
+      "blockers": []
+    }
+  },
+  {
+    "scenario": "13-results-screen",
+    "diagnostics": {
+      "frame": 539,
+      "phase": "finished",
+      "raceTime": 0.1,
+      "countdown": 0,
+      "section": "outpost",
+      "checkpoint": 9,
+      "checkpointCount": 9,
+      "position": 1,
+      "vehicles": [
+        {
+          "id": "player",
+          "progress": 0.9870368799018837,
+          "speedKph": 110.86268472534847,
+          "surface": "gravel",
+          "airborne": false
+        },
+        {
+          "id": "aggressive",
+          "progress": 0.0005931080938448526,
+          "speedKph": 12.494904202165626,
+          "surface": "gravel",
+          "airborne": false
+        },
+        {
+          "id": "clean",
+          "progress": 0,
+          "speedKph": 12.301053648732173,
+          "surface": "gravel",
+          "airborne": false
+        },
+        {
+          "id": "erratic",
+          "progress": 0,
+          "speedKph": 16.938123908579872,
+          "surface": "gravel",
+          "airborne": false
+        }
+      ],
+      "player": {
+        "position": {
+          "x": 699.5734485332528,
+          "y": 45.46824738010538,
+          "z": 4002.205262087631
+        },
+        "speedKph": 110.86268472534847,
+        "progress": 0.9870368799018837,
+        "routeDistance": 5156.755722562233,
+        "lateralOffset": 2.948930161847474,
+        "headingAlignment": 0.9997027701070433,
+        "surface": "gravel",
+        "wrongWay": false
+      },
+      "renderer": {
+        "calls": 206,
+        "triangles": 81854,
+        "geometries": 138,
+        "textures": 47,
+        "pipeline": {
+          "enabled": true,
+          "passes": 3,
+          "renderTargetWidth": 2592,
+          "renderTargetHeight": 1675,
+          "postProcessingScale": 1,
+          "normalAwareEdges": true,
+          "atmosphereSteps": 6
+        }
+      },
+      "physics": {
+        "engine": "custom-arcade-4wheel",
+        "timestep": 0.016666666666666666,
+        "bodies": 4,
+        "wheelContacts": 16
+      },
+      "quality": {
+        "preset": "high",
+        "pixelRatio": 1.5,
+        "shadowResolution": 2048,
+        "terrainLOD": 3,
+        "foliageDensity": 1,
+        "particleDensity": 1,
+        "postProcessingScale": 1,
+        "edgePassEnabled": true
+      },
+      "metrics": {
+        "fps": 2.673938725742497,
+        "averageFrameMs": 373.98014785186257,
+        "p95FrameMs": 466.79998779296875,
+        "maxFrameMs": 1416.699951171875,
+        "frameSamples": 539
+      },
+      "canvas": {
+        "clientWidth": 1728,
+        "clientHeight": 1117,
+        "width": 2592,
+        "height": 1675,
+        "dpr": 1.4995523724261415,
+        "deviceDpr": 2
+      }
+    },
+    "camera": {
+      "camera": {
+        "x": 695.1129572417312,
+        "y": 52.09499457467731,
+        "z": 3984.843974900034
+      },
+      "player": {
+        "x": 699.5534567364763,
+        "y": 45.250728630616244,
+        "z": 4004.2612256364046
+      },
+      "blockers": []
+    }
+  }
+]

@@ -1,0 +1,124 @@
+{
+  "durationSeconds": 60.05189999985695,
+  "frameCount": 370,
+  "averageFps": 6.163492468045623,
+  "medianFrameMs": 150.09999999999854,
+  "p95FrameMs": 200,
+  "maxFrameMs": 466.59999999999854,
+  "framesAbove50Ms": 370,
+  "diagnostics": {
+    "frame": 402,
+    "phase": "racing",
+    "raceTime": 38.9833333333324,
+    "countdown": 0,
+    "section": "ridge",
+    "checkpoint": 8,
+    "checkpointCount": 9,
+    "position": 3,
+    "vehicles": [
+      {
+        "id": "player",
+        "progress": 0.8700297442158895,
+        "speedKph": 42.9680604051859,
+        "surface": "gravel",
+        "airborne": false
+      },
+      {
+        "id": "aggressive",
+        "progress": 0.8724313708688111,
+        "speedKph": 48.561399969056275,
+        "surface": "gravel",
+        "airborne": false
+      },
+      {
+        "id": "clean",
+        "progress": 0.8702473334722985,
+        "speedKph": 38.08847910466486,
+        "surface": "gravel",
+        "airborne": false
+      },
+      {
+        "id": "erratic",
+        "progress": 0.8697669873035324,
+        "speedKph": 51.813701189121986,
+        "surface": "gravel",
+        "airborne": false
+      }
+    ],
+    "player": {
+      "position": {
+        "x": 688.9258164024403,
+        "y": 83.88862626998358,
+        "z": 3418.7917944610012
+      },
+      "speedKph": 42.9680604051859,
+      "progress": 0.8700297442158895,
+      "routeDistance": 4545.454130073263,
+      "lateralOffset": -2.840344186950367,
+      "headingAlignment": 0.9838718737690388,
+      "surface": "gravel",
+      "wrongWay": false
+    },
+    "renderer": {
+      "calls": 709,
+      "triangles": 120642,
+      "geometries": 138,
+      "textures": 47,
+      "pipeline": {
+        "enabled": true,
+        "passes": 3,
+        "renderTargetWidth": 1209,
+        "renderTargetHeight": 781,
+        "postProcessingScale": 0.7,
+        "normalAwareEdges": true,
+        "atmosphereSteps": 4
+      }
+    },
+    "physics": {
+      "engine": "custom-arcade-4wheel",
+      "timestep": 0.016666666666666666,
+      "bodies": 4,
+      "wheelContacts": 16
+    },
+    "quality": {
+      "preset": "low",
+      "pixelRatio": 1,
+      "shadowResolution": 1024,
+      "terrainLOD": 1,
+      "foliageDensity": 0.45,
+      "particleDensity": 0.45,
+      "postProcessingScale": 0.7,
+      "edgePassEnabled": true
+    },
+    "metrics": {
+      "fps": 5.65260769509282,
+      "averageFrameMs": 176.90949981689454,
+      "p95FrameMs": 216.6999969482422,
+      "maxFrameMs": 1716.5,
+      "frameSamples": 400
+    },
+    "canvas": {
+      "clientWidth": 1728,
+      "clientHeight": 1117,
+      "width": 1728,
+      "height": 1117,
+      "dpr": 1,
+      "deviceDpr": 2
+    }
+  },
+  "targets": {
+    "averageFps58": false,
+    "medianBelow16_7": false,
+    "p95Below20": false,
+    "noFrameAbove50": false
+  },
+  "environment": {
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.7778.96 Safari/537.36",
+    "webglVendor": "Google Inc. (Google)",
+    "webglRenderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "softwareRenderer": true,
+    "targetDeviceDetected": false,
+    "audioActive": true
+  },
+  "certification": "unavailable-software-renderer"
+}

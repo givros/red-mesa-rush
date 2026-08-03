@@ -1,0 +1,47 @@
+{
+  "completed": true,
+  "simulatedSeconds": 275.0833333334118,
+  "steps": 16499,
+  "racers": [
+    {
+      "id": "player",
+      "finished": true,
+      "finishTime": 249.9754220888697,
+      "routeDistance": 5224.481301119002,
+      "checkpoint": 9,
+      "checkpointCount": 9,
+      "placement": 1,
+      "wrongWay": false
+    },
+    {
+      "id": "aggressive",
+      "finished": true,
+      "finishTime": 275.0714476669941,
+      "routeDistance": 5221.448412973123,
+      "checkpoint": 9,
+      "checkpointCount": 9,
+      "placement": 4,
+      "wrongWay": false
+    },
+    {
+      "id": "clean",
+      "finished": true,
+      "finishTime": 253.4515977077405,
+      "routeDistance": 5224.481301119002,
+      "checkpoint": 9,
+      "checkpointCount": 9,
+      "placement": 2,
+      "wrongWay": false
+    },
+    {
+      "id": "erratic",
+      "finished": true,
+      "finishTime": 257.07715653365426,
+      "routeDistance": 5224.481301119002,
+      "checkpoint": 9,
+      "checkpointCount": 9,
+      "placement": 3,
+      "wrongWay": false
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+node_modules/
+dist/
+test-results/
+artifacts/test-results/
+artifacts/canvas-inspection/
+.playwright-cli/
+playwright-report/
+coverage/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store

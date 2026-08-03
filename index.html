@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#9cdce0" />
+    <meta name="description" content="Red Mesa Rush — a procedural cel-shaded rally raid." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%23d8ff45' stroke='%23112e32' stroke-width='5' d='M8 45 24 11l9 15 8-9 15 28z'/%3E%3Cpath stroke='%23112e32' stroke-width='5' d='M9 51h46'/%3E%3C/svg%3E" />
+    <title>Red Mesa Rush</title>
+  </head>
+  <body>
+    <main id="app">
+      <canvas id="game-canvas" tabindex="0" aria-label="Red Mesa Rush game"></canvas>
+
+      <section id="hud" class="is-hidden" aria-live="polite">
+        <div class="hud-top-left ink-panel cut-corner">
+          <div class="position-lockup"><strong id="position-value">1</strong><span>/4</span></div>
+          <div class="race-readouts">
+            <div><span>STAGE</span><b id="race-time">00:00.000</b></div>
+            <div><span>GATE</span><b><i id="checkpoint-value">01</i>/<i id="checkpoint-total">16</i></b></div>
+          </div>
+        </div>
+
+        <div class="hud-top-center">
+          <div class="split-row"><div id="split-chip" class="split-chip">SPLIT <b>—</b></div><div id="gap-chip" class="gap-chip">GAP <b>—</b></div></div>
+          <div id="corner-preview" class="corner-preview"><span class="corner-arrow">↘</span><b>FAST RIGHT</b><small>120 m</small></div>
+        </div>
+
+        <button id="pause-button" class="icon-button pause-button" aria-label="Pause">Ⅱ</button>
+
+        <div id="event-banner" class="event-banner" aria-hidden="true"></div>
+        <div id="countdown" class="countdown" aria-hidden="true"></div>
+        <div id="wrong-way" class="warning-banner">WRONG WAY</div>
+        <div id="recovery-prompt" class="recovery-prompt"><kbd>R</kbd> HOLD TO RECOVER</div>
+
+        <div class="speed-cluster">
+          <div class="speed-arc" aria-hidden="true"><span></span></div>
+          <div class="speed-digits"><strong id="speed-value">000</strong><small>KM/H</small></div>
+          <div class="gear"><span>GEAR</span><b id="gear-value">1</b></div>
+          <div id="surface-value" class="surface-badge surface-gravel">HARD GRAVEL</div>
+        </div>
+
+        <div class="route-profile ink-panel">
+          <div class="route-label"><span>RED MESA</span><b id="section-value">PLATEAU START</b></div>
+          <div class="route-line">
+            <span class="terrain-profile"></span>
+            <i class="section-tick t1"></i><i class="section-tick t2"></i><i class="section-tick t3"></i>
+            <i class="section-tick t4"></i><i class="section-tick t5"></i><i class="section-tick t6"></i>
+            <i class="section-tick t7"></i><i class="section-tick t8"></i><i class="section-tick t9"></i>
+            <b id="route-player" class="route-marker player-marker" style="--progress:0%">YOU</b>
+            <b id="route-rival-1" class="route-marker rival marker-red" style="--progress:0%">VEX</b>
+            <b id="route-rival-2" class="route-marker rival marker-cyan" style="--progress:0%">ORA</b>
+            <b id="route-rival-3" class="route-marker rival marker-gold" style="--progress:0%">KIP</b>
+          </div>
+          <div class="route-endpoints"><span>PLATEAU</span><span id="distance-left">5.2 KM</span><span>OUTPOST</span></div>
+        </div>
+      </section>
+
+      <section id="title-screen" class="modal-layer title-screen">
+        <div class="title-sun" aria-hidden="true"></div>
+        <div class="title-copy">
+          <p class="eyebrow">FOUR DRIVERS · ONE WAY DOWN</p>
+          <h1><span>RED MESA</span><strong>RUSH</strong></h1>
+          <p class="stage-name">STAGE 01 — AFTERSTORM DESCENT</p>
+          <div class="stage-facts"><span>5.2 KM</span><i></i><span>10 SECTORS</span><i></i><span>HIGH DESERT</span></div>
+        </div>
+        <div class="title-actions">
+          <button id="start-button" class="primary-button"><span>START STAGE</span><b>↗</b></button>
+          <button id="settings-button" class="text-button">SETTINGS &amp; CONTROLS</button>
+          <p class="control-hint"><kbd>WASD</kbd> DRIVE <kbd>SPACE</kbd> HANDBRAKE <kbd>R</kbd> RECOVER</p>
+        </div>
+      </section>
+
+      <section id="settings-screen" class="modal-layer compact-modal is-hidden" aria-modal="true" role="dialog">
+        <div class="modal-card ink-panel">
+          <header><p class="eyebrow">RALLY CONFIG</p><h2>SETTINGS</h2></header>
+          <label><span>QUALITY</span><select id="quality-select"><option value="high">HIGH — RETINA</option><option value="medium">MEDIUM</option><option value="low">LOW</option></select></label>
+          <label><span>MOTION EFFECTS</span><input id="motion-slider" type="range" min="0" max="100" value="75" /></label>
+          <label><span>MASTER VOLUME</span><input id="volume-slider" type="range" min="0" max="100" value="72" /></label>
+          <div class="controls-grid"><span><kbd>W / ↑</kbd><b>THROTTLE</b></span><span><kbd>S / ↓</kbd><b>BRAKE</b></span><span><kbd>A D</kbd><b>STEER</b></span><span><kbd>SPACE</kbd><b>HANDBRAKE</b></span><span><kbd>R</kbd><b>RECOVER</b></span><span><kbd>C</kbd><b>CAMERA</b></span></div>
+          <button id="settings-close" class="primary-button"><span>BACK</span><b>←</b></button>
+        </div>
+      </section>
+
+      <section id="pause-screen" class="modal-layer compact-modal is-hidden" aria-modal="true" role="dialog">
+        <div class="modal-card ink-panel pause-card">
+          <p class="eyebrow">STAGE INTERRUPTED</p><h2>PAUSED</h2>
+          <button id="resume-button" class="primary-button"><span>RESUME</span><b>▶</b></button>
+          <button id="restart-pause-button" class="secondary-button">RESTART STAGE</button>
+          <button id="settings-pause-button" class="text-button">SETTINGS &amp; CONTROLS</button>
+        </div>
+      </section>
+
+      <section id="results-screen" class="modal-layer results-screen is-hidden" aria-modal="true" role="dialog">
+        <div class="results-card ink-panel">
+          <p class="eyebrow">AFTERSTORM DESCENT · OFFICIAL TIME</p>
+          <div class="results-heading"><div><span id="results-place">1ST</span><h2 id="results-title">CANYON CROWNED</h2></div><strong id="results-time">04:18.247</strong></div>
+          <div id="results-list" class="results-list"></div>
+          <div class="results-summary"><span><small>BEST</small><b id="best-time">—</b></span><span><small>BEST SPLIT</small><b id="best-split">—</b></span><span><small>CRASHES</small><b id="crash-count">0</b></span><span><small>DRIVING</small><b id="clean-driving">CLEAN</b></span></div>
+          <div class="results-actions"><button id="restart-results-button" class="primary-button"><span>RACE AGAIN</span><b>↻</b></button><button id="title-button" class="secondary-button">BACK TO TITLE</button></div>
+        </div>
+      </section>
+
+      <div id="flash-overlay" aria-hidden="true"></div>
+      <div id="letterbox" aria-hidden="true"><i></i><i></i></div>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
